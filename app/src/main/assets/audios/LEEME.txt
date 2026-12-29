@@ -1,0 +1,2 @@
+Opcional: coloca aqui audios por letra (m.mp3, p.mp3, s.mp3 ...).
+Si falta un archivo, la app usa su motor de sonido o la voz del sistema.
