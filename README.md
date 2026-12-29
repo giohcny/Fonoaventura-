@@ -6,8 +6,7 @@ App Android de conciencia fonológica (WebView + HTML local). Funciona sin inter
 Pide el permiso al abrir y de nuevo al grabar si falta. Si se denegó para siempre, ofrece abrir los ajustes.
 
 ## Compilar el APK
-- **GitHub:** pestaña Actions > "Compilar APK" > descargar el artefacto `FonoAventuraKids-apk`.
-- **Android Studio:** abrir la carpeta y ejecutar.
+Cada cambio en `main` publica un APK firmado en Releases. Necesita los secretos `FIRMA_BASE64` y `FIRMA_CLAVE` (alias `fono`).
 
 Requiere Android 10 o superior. Para la voz, el dispositivo necesita un motor de texto a voz en español.
 
