@@ -52,7 +52,7 @@ public class NativeBridge {
         String message;
         try {
             ContentValues values = new ContentValues();
-            values.put(MediaStore.Downloads.DISPLAY_NAME, name.replaceAll("[^\\w.\\-]", "_"));
+            values.put(MediaStore.Downloads.DISPLAY_NAME, name.replaceAll("[^\\w.\\-ñ]", "_"));
             values.put(MediaStore.Downloads.MIME_TYPE, mime.split(";")[0]);
             values.put(MediaStore.Downloads.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS + "/FonoAventura");
             Uri uri = activity.getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, values);
